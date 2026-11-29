@@ -6,6 +6,28 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.2</title>
+      <pubDate>Sun, 29 Nov 2026 03:59:32 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.2</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.2</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Significantly faster app launch via Metal prewarming, speculative off-main shell and Keychain startup, progressive font registration, and zero-`SIGWINCH` terminal adoption.
+- Instant Settings Material Map rendering on open by prewarming the active theme backdrop off the main thread, plus resting axis labels, live tint/blur readouts, adaptive contrast over pale regions, and a hand cursor scoped to the knob.
+- Smoother sidebar and inspector slides that keep pane content stationary, fade outer edge hairlines near the window edge, and close and reopen automatically around Tab Overview.
+- Refined sidebar rows (closed by default, accent-colored selection, optically centered single-line titles, quiet numerals), plain numerals on inactive Tab Overview cards, and titlebar well backgrounds scaled to glass opacity and blur.
+- Updated About window layout with a theme-tinted corner mark and a bundled Acknowledgments sheet.
+
+### Fixed
+
+- Horizontal prompt shift when the Tab Overview closing animation settles onto the active terminal.
+- Text alignment drift during sidebar slide snapshots and Auto Layout conflicts when collapsing side panes.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.2/Glass-1.0.0-beta.2.zip" length="16252066" type="application/octet-stream" sparkle:edSignature="AGVaFk8BPATGw2bbtOYyBELP96EAvoSC/W4DpG8nB7w6TlRT+2p8gsXI8Ya8cNuDUjiCYHe+nh67CltQwLUJDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.1</title>
       <pubDate>Fri, 27 Nov 2026 09:18:13 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
