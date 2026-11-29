@@ -6,6 +6,25 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.4</title>
+      <pubDate>Sun, 29 Nov 2026 23:58:20 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.4</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.4</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Full-screen windows now auto-hide the toolbar at rest (matching macOS Terminal.app) and slide down a toolbar styled with the same glass material, color, and tint as the sidebar when hovering the top edge.
+- Smoother full-screen enter and exit transitions with translucent exit easing, synchronized Metal surface handoff, and suspended behind-window blur while in full screen to eliminate WindowServer GPU overhead.
+
+### Fixed
+
+- Window path title (`~`) dropping to the bottom-left corner in full screen and popping in abruptly on exit.
+- Brief stale Metal frame flash behind the traffic lights, dark toolbar strip overlap, and prompt clipping during full-screen transitions.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.4/Glass-1.0.0-beta.4.zip" length="16296301" type="application/octet-stream" sparkle:edSignature="oQ9UmvNeS3d6mLTlcETEAQ70mMTlMPNQGU1r25UyRYiIK+taBxfZPLcxW9QhcMjaLue8qYwzzYZBtHpQYizKDQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.3</title>
       <pubDate>Sun, 29 Nov 2026 04:16:56 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
