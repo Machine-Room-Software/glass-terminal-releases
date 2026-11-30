@@ -6,6 +6,25 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.5</title>
+      <pubDate>Mon, 30 Nov 2026 10:39:42 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.5</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.5</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Aligned the right-side toolbar controls with the traffic lights' distance from the window edge for balanced left/right titlebar symmetry.
+- Padded the regular terminal text area on both sides to match the traffic-light edge inset, while leaving alternate-screen TUI apps (`vim`, `htop`, `btop`, etc.) at their full width with a single atomic resize on entry and exit.
+- Refined Tab Overview tile hover to use a restrained neutral glass rim, subtle lift, and filled accent number badge on the hovered tile, reserving a clean glow-free accent border for keyboard navigation and context menus.
+
+### Fixed
+
+- Tab Overview entry and close animations no longer highlight a tile with the focus border when the pointer isn't over it.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.5/Glass-1.0.0-beta.5.zip" length="16309557" type="application/octet-stream" sparkle:edSignature="fMmA5vlLwtc2cRQnqrelr4bJs7IuNWM6Lb7SGWKMcA9wynBomiqiPiKAG/BDcKwCSUDC0uyVC029S/lFgldkBg==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.4</title>
       <pubDate>Sun, 29 Nov 2026 23:58:20 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
