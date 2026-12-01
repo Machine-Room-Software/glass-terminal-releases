@@ -6,6 +6,26 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.6</title>
+      <pubDate>Tue, 01 Dec 2026 12:08:40 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.6</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.6</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Redesigned the About window as a centered colophon with one-click version copy, attribution link, theme-tinted corner mark, and consistent keyboard tab order.
+
+### Fixed
+
+- Unchecking **Match system appearance** in Settings now restores your previous Dark or Light glass mode (surviving relaunch and Undo/Redo) instead of adopting the current system appearance.
+- Alternate-screen history scrollback now stays stable across window resizes, returns to the live view cleanly on key presses (deferring during synchronized output and ignoring key-up and modifier events), and absorbs trailing trackpad momentum on return so scroll events do not leak into TUI apps.
+- Settings import review now accurately separates shell arguments and key mappings into the opt-in command-changes section instead of also listing them under automatic changes.
+- Disabled macOS toolbar display-mode customization menu items on Glass terminal and Settings toolbars.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.6/Glass-1.0.0-beta.6.zip" length="16481442" type="application/octet-stream" sparkle:edSignature="+wu/ZHNRFTYFM5LALVAgb27rmdIqd2y/QOx7KxLO3OQMq8NbwKrnpXqhkZZkVqRUyI1zCkOkoAKjKznlIYwzCg==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.5</title>
       <pubDate>Mon, 30 Nov 2026 10:39:42 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
