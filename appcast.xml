@@ -6,6 +6,19 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.8</title>
+      <pubDate>Wed, 02 Dec 2026 23:33:52 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.8</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.8</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Reduced theme background tint intensity by roughly half across both Dark and Light glass modes (for built-in themes and custom accents) for a subtler, more neutral glass surface.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.8/Glass-1.0.0-beta.8.zip" length="16482193" type="application/octet-stream" sparkle:edSignature="9MYD2azHVYoVdjVx4dPNbUj28xpdKjYN6X5FfOoaDR8RpsV4CjoqULWLpmukLE1rPmgR06PtEweKjH4Fahf5Cg==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.7</title>
       <pubDate>Wed, 02 Dec 2026 12:59:41 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
