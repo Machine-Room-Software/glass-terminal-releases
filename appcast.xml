@@ -6,6 +6,23 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.9</title>
+      <pubDate>Wed, 02 Dec 2026 23:52:25 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.9</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.9</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Added
+
+- Added a **Tint text** toggle in **Settings › Appearance › Theme** (enabled by default, with Undo support) so you can independently enable or disable subtle theme tinting on default terminal text and the window title while keeping ANSI colors and sidebar chrome neutral.
+
+### Improved
+
+- Calibrated theme text tinting across Dark and Light glass modes: Default retains its warm `#F8ECDD` dark text, other dark presets and custom accent colors now derive a subtle matching tint automatically, and light-mode ink chroma is cut roughly in half to complement the calmer light glass surface.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.9/Glass-1.0.0-beta.9.zip" length="16486273" type="application/octet-stream" sparkle:edSignature="g+ilj6heu2N4Jw81TpVqWbskYfdlnGNbypRjY0ZD4TFRYYTrl6gKTR3kbwgDCThlz3uKyj4zRfBAa3a9w8M3AA==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.8</title>
       <pubDate>Wed, 02 Dec 2026 23:33:52 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
