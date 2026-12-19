@@ -6,6 +6,24 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-rc.1</title>
+      <pubDate>Sat, 19 Dec 2026 16:05:08 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-rc.1</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-rc.1</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Restored the hover-revealed close strip on numbered toolbar tab buttons (revealing a corner close badge on hover while holding the well steady so multiple tabs can be closed in place; `Option`-click, middle-click, context menu, and `Delete` continue to close tabs).
+- Simplified **Tab Overview** card chrome by removing the active-tab dot and colored border—opening Tab Overview without an entry highlight and using a neutral monochrome focus ring for keyboard navigation.
+
+### Fixed
+
+- Fixed clipped text in **Tab Overview** thumbnails when opening the Inspector, Sidebar, or resizing a window by keeping background tab view sizes synchronized with the active terminal pane.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-rc.1/Glass-1.0.0-rc.1.zip" length="15491871" type="application/octet-stream" sparkle:edSignature="Cpuanzu9KBvKKfY8eDSWbYdQ69c48pPLWL7ZOyjqb6optHi+wW5A/WqMnaSpCX/Fv39xicDQwk0QZhZ8waxKDw==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.10</title>
       <pubDate>Sat, 19 Dec 2026 15:26:26 +0000</pubDate>
       <sparkle:version>11</sparkle:version>
