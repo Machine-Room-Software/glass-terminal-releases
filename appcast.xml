@@ -6,6 +6,31 @@
     <description>Most recent releases of Glass.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.0-beta.10</title>
+      <pubDate>Sat, 19 Dec 2026 15:26:26 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.10</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/Machine-Room-Software/glass-terminal-releases/releases/tag/v1.0.0-beta.10</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[### Improved
+
+- Redesigned **Settings** with a native macOS preferences toolbar across six focused panes (**Appearance**, **Text**, **Windows & Tabs**, **Shell**, **Input**, and **Notifications**), direct opacity and blur sliders with live percentage readouts, recessed glass text fields, a footer **Reset…** control, and updated editor sheets (`Shell Arguments`, `App Shortcuts`, `Terminal Key Mappings`, and `Word Selection`).
+- Refined **Sidebar**, **Toolbar**, **Inspector**, and **Tab Overview** tab chrome to keep active selection quiet monochrome glass—reserving accent color for transient attention states (unseen output, bell alerts, `⌘`-held shortcut callouts, and keyboard focus)—with select-only toolbar tab slots (`Option`-click to close), cleaner Inspector layout, and streamlined context menus.
+- Improved WCAG contrast calibration, VoiceOver announcements, Undo/Redo wiring across Settings controls, and About window acknowledgments formatting.
+
+### Removed
+
+- Removed the separate **Environment** settings tab and Keychain secret sharing surface to keep Glass focused on core terminal preferences.
+- Removed inline tab renaming across the sidebar, Tab Overview, and tab context menus.
+
+### Fixed
+
+- Eliminated momentary vertical scrollbar flashes when switching panes or expanding rows in the Settings window.
+- Fixed Tab Overview lifted card close hit targets, persistent error banner layout, and Help search index synchronization.]]></description>
+      <enclosure url="https://github.com/Machine-Room-Software/glass-terminal-releases/releases/download/v1.0.0-beta.10/Glass-1.0.0-beta.10.zip" length="15475736" type="application/octet-stream" sparkle:edSignature="Y713KX/7bAY97kyRDtwkjSHBGiwpfE1jcFjTHcjl8pS+0t92b+2xU350CvBslaxJ7rzrtdPpmd4Ynjf1VUDAAw==" />
+    </item>
+    <item>
       <title>Version 1.0.0-beta.9</title>
       <pubDate>Wed, 02 Dec 2026 23:52:25 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
